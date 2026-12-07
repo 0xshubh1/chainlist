@@ -1,4 +1,10 @@
-  const privacyStatement = {
+export const privacyStatement = {
+  xrpc:
+    "XRPC.CL operates zero-log public RPC endpoints on sovereign infrastructure in Chile. We do not store IP addresses, request bodies, wallet addresses or transaction metadata. Anonymous rate limiting uses the client IP in memory only for the current window. Metrics are aggregate counters only (network, method, outcome). No KYC required. https://xrpc.cl/tos.html",
+  beam:
+    "Beam does not log or store IP addresses, user agents or request bodies. Rate limiting uses the client IP in memory only for the current one-second window. Only aggregate counts (per method, per hour, per referring dApp origin) and a daily-salted, non-reversible unique-client estimate are kept. Signed transactions submitted via eth_sendRawTransaction are forwarded unchanged and retained for operational records (they are public once mined). https://beamrpc.com/privacy/",
+  degenprotocol:
+    "We do not track, log, or store user IP addresses, location metadata, or wallet details. Any temporary data is used strictly for service rate limiting and load balancing. https://degenprotocol.io/privacy",
   chainpulse:
       "We use client IP addresses for per-IP rate limiting, abuse prevention, and aggregated public RPC usage analytics. We do not sell personal data or use public RPC traffic for advertising profiles. Details: https://bsc-rpc.chainpulse.cc/privacy",
   blockswap:
@@ -13,7 +19,7 @@
     "We may collect certain information automatically when you use our Services, such as your Internet protocol (IP) address, user settings, MAC address, cookie identifiers, mobile carrier, mobile advertising and other unique identifiers, browser or device information, location information (including approximate location derived from IP address), and Internet service provider. https://www.alchemy.com/policies/privacy-policy",
   nodereal: `We may automatically record certain information about how you use our Sites (we refer to this information as "Log Data"). Log Data may include information such as a user's Internet Protocol (IP) address, device and browser type, operating system, the pages or features of our Sites to which a user browsed and the time spent on those pages or features, the frequency with which the Sites are used by a user, search terms, the links on our Sites that a user clicked on or used, and other statistics. We use this information to administer the Service and we analyze (and may engage third parties to analyze) this information to improve and enhance the Service by expanding its features and functionality and tailoring it to our users' needs and preferences. https://nodereal.io/terms`,
   publicnode: `We do not store or track any user data with the exception of data that will be public on chain. We do not correlate wallets address's with IP's,  any data which is needed to transact is deleted after 24 hours. We also do no use any Analytics or 3rd party website tracking. https://www.publicnode.com/privacy`,
-  valve: `Valve runs a privacy-respecting public RPC. For this public endpoint we retain no request logs and store no client IP addresses: access logging is disabled for the public key, request analytics record no IP, and per-IP rate-limiting uses ephemeral, salted-hashed counters (auto-expiring, no raw IP at rest). We do not correlate wallet addresses with IP addresses, sell user data, or run third-party analytics. RPC calls are served by Valve's own nodes. https://valve.city/#/privacy`,
+  valve: `Valve runs a privacy-respecting public RPC. For this public endpoint we retain no request logs and store no client IP addresses: access logging is disabled for the public key, request analytics record no IP, and per-IP rate-limiting uses ephemeral, salted-hashed counters (auto-expiring, no raw IP at rest). We do not correlate wallet addresses with IP addresses, sell user data, or run third-party analytics. RPC calls are served by Valve's own nodes, public infrastructure, and external privately run infrastructure. https://valve.city/#/privacy`,
   onerpc:
     "With the exception of data that will be public on chain, all the other metadata / data should remain private to users and other parties should not be able to access or collect it. 1RPC uses many different techniques to prevent the unnecessary collection of user privacy, which prevents tracking from RPC providers. https://docs.1rpc.io/web3-relay/overview",
   builder0x69: "Private transactions / MM RPC: https://twitter.com/builder0x69",
@@ -39,6 +45,8 @@
     "Except for the data that is publicly accessible on the blockchain, RadiumBlock does not collect or keep any user information (like location, IP address, etc.) transmitted via our RPC. For more information about our customer privacy policy please visit https://radiumblock.com/privacy.html",
   etcnetworkinfo:
     "We do use analytics at 3rd party tracking websites (Google Analytics & Google Search Console) the following interactions with our systems are automatically logged when you access our services, such as your Internet Protocol (IP) address as well as accessed services and pages(Packet details are discarded / not logged!). Data redemption is varying based on traffic, but deleted after 31 days We do use these infos to improve our services.",
+  etcmc:
+    "ETCMC public RPC minimizes data collection. We do not log request payloads or correlate wallet addresses with IP addresses. Limited operational data may be processed for rate limiting, abuse prevention, and service reliability. https://etcmc.xyz/privacy",
   omnia:
     "All the data and metadata remain private to the users. No third party is able to access, analyze or track it. OMNIA leverages different technologies and approaches to guarantee the privacy of their users, from front-running protection and private mempools, to obfuscation and random dispatching. https://blog.omniatech.io/how-omnia-handles-your-personal-data",
   blockpi:
@@ -90,6 +98,8 @@
   meowrpc:
     "With the exclusion of data that will be openly visible and available on the blockchain, MEOWRPC does not track or store any kind of user information (such as location, IP address, etc.) that passes through our RPC. For further details regarding our privacy practices, we encourage you to refer to our Privacy Policy. https://privacy.meowrpc.com",
   drpc: "Specific types of technical data that we may temporarily log include:IP address (only in logs for redirecting requests to the nearest RPC nodes and rate limiting at the free level, which are cleared weekly). The user ID is hidden in the temporary logs, so it is not possible to link them to a specific user.https://drpc.org/privacy-policy",
+  pluginrpc:
+    "Plugin RPC public endpoints do not use cookies and do not collect or store personal data. IP addresses are processed in memory solely for per-IP rate limiting and are not retained. https://rpc.plugin.global/terms",
   las: "The Living Assets network does not store any personal data provided by its users. The network solely communicates on-chain signatures generated by web3 compatible wallets. However, it is possible that clients utilizing the network may necessitate supplementary information from their users to fulfill Know Your Customer obligations. In such cases, explicit consent from the users is mandatory, following standard procedures.",
   dwellir:
     "Except for the data that is publicly accessible on the blockchain, Dwellir does not collect or keep any user information (like location, IP address, etc.) transmitted via our RPC. For more information about our privacy methods, we suggest checking out our Privacy Policy at https://www.dwellir.com/privacy-policy",
@@ -105,6 +115,8 @@
     "PulseChainStats RPC does not store or track user information. We only temporarily log IP addresses for rate limiting and DDoS protection purposes. Logs are automatically deleted after 7 days. No wallet addresses or transaction data are correlated with IP addresses.",
   pulsechain:
     "rpc.pulsechain.com does not log, store, or track user data. It retains no request or access logs, including IP addresses, request origins, request contents, wallet addresses, or transaction metadata, and does not sell or share user data. Signed transactions broadcast through the RPC may be recorded publicly on PulseChain as part of normal blockchain operation. https://rpc.pulsechain.com/privacy",
+  levko:
+    "rpc.levko.io is a private PulseChain RPC that sells limited wallet seats. No RPC request or access logs are retained (including IP addresses, request contents, or headers). To operate seats we process only generated account numbers, the funding wallet address, on-chain payment details, and seat duration/expiry, solely for allocation, payment verification, and recovery by signature. We do not collect emails or other off-chain personal identifiers, use trackers, or sell data. Public blockchain data remains public. https://rpc.levko.io/privacy",
   chainstack:
     "We process certain personal data to provide you with the core functionality of our Services. Specifically, when you are: Using the Chainstack Console, we process your name, surname, email address (your account identifier), organization name, IP address, all HTTP headers (most importantly User-Agent), cookies; Using the Chainstack Blockchain infrastructure, we process nodes' token stored in Chainstack Vault, IP address and HTTP headers, request body, API token in Chainstack Vault.https://chainstack.com/privacy/",
   shardeum:
@@ -184,7 +196,7 @@
   buildbear:
     "Usage Data is collected automatically when using the Service.Usage Data may include information such as Your Device's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that You visit, the time and date of Your visit, the time spent on those pages, unique device identifiers and other diagnostic data.https://www.buildbear.io/privacy-policy",
   BlockRazor:
-    "Privacy notice: BlockRazor RPC does not track any kind of user information (i.e. IP, location, etc.). Only information that is public on the blockchain are preserved, such as timestamp of a transaction. For more information please visit: https://blockrazor.gitbook.io/blockrazor/scutum-mev-protect-rpc#privacy-statement",
+    "Privacy notice: BlockRazor RPC does not track any kind of user information (i.e. IP, location, etc.). Only information that is public on the blockchain are preserved, such as timestamp of a transaction. For more information please visit: https://docs.blockrazor.io/statement/privacy-statement",
   numa: "Usage Data may include information such as Your Device's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that You visit, the time and date of Your visit, the time spent on those pages, unique device identifiers, and other diagnostic data. Check out our Terms of use: https://app.numa.network/terms-of-use/ and Privacy Policy: https://app.numa.network/privacy-policy/",
   Histori:
     "At Histori, we do not log, store, or track your IP address, country, location, or any personal data while making RPC requests and REST API calls. Learn more at: https://histori.xyz/support/privacy-policy",
@@ -194,8 +206,6 @@
     "For rate-limiting and to prevent abuse, we collect and store the IP address of the user making the request. This data is stored for 1 month and is not shared with any third parties. https://owlracle.info/privacy",
   DTEAM:
     "We do not log, store, or track your IP, location, or personal data during RPC requests. https://dteam.tech/privacy-policy",
-  "0xRPC":
-    "We don't collect IPs, hash info, browser info, or any attributes sent by the request. See https://0xrpc.io/privacy",
   RHINO:
     "We never collect, store, or track any identifying information. Data points like request volumes and success rates are only aggregated to monitor API performance. For more details, please visit https://rhinostake.com/resources/rhino-apis-terms-conditions",
   GrandValley:
@@ -241,6 +251,8 @@
     "When you interact with our Site, our servers automatically collect certain technical information to help us operate, maintain, and improve our services. This information may include details such as your device identifier, IP address, browser type, operating system, and the date and time of your visit. https://hgraph.com/privacy",
   mirasmanda:
     "Mirasmanda RPC does not collect or store any personally identifiable information (PII), including IP addresses, wallet addresses, or request metadata. The only data recorded on our infrastructure is what is publicly available on the blockchain. No user data is shared with third parties. For more information, visit https://asterium.uz",
+  pulsonic:
+    "No user data is collected or stored. IP addresses are used only for rate limiting and are logged only when a request is refused, then deleted after 7 days. No request logs, no request bodies. https://pulsonic.cloud/privacy",
   routemesh:
     "RouteMesh may process basic request metadata (for example: chain ID, method, timestamp, request size, and coarse location from network edge data) to run routing, apply rate limits, improve reliability, and monitor service health. For more details visit https://routeme.sh/privacy",
   mevx:
@@ -256,12 +268,47 @@
   keccakio:
     "keccak.io does not require accounts, email, or KYC, does not log client IP addresses, and does not correlate requests to users. https://keccak.io/privacy",
   seleman:
-    "SELEMAN public JSON-RPC does not store or track user data, does not log client IP addresses to persistent storage, and does not correlate requests with wallet addresses. Ephemeral in-memory rate-limit counters (≤60s) may be used solely for abuse prevention and are not retained as historical logs. No analytics or third-party tracking on the RPC path. https://seleman.monarcaproject.com/privacy",
+    "SELEMAN public JSON-RPC does not store or track user data, does not log client IP addresses to persistent storage, and does not correlate requests with wallet addresses. Ephemeral in-memory rate-limit counters (≤60s) may be used solely for abuse prevention and are not retained as historical logs. No analytics or third-party tracking on the RPC path. https://explorer.primevertexlabs.com.mx/privacy",
+  backrunshield:
+    "Backrun Shield keeps web access logs (IP, time, request details) for 7 days and counts rate limits per IP in memory only. For each eth_sendRawTransaction it records the hash, sender, recipient, value, call data, time and requesting IP (never the signed bytes), with no set deletion date. Transactions go privately to block builders (48Club, BlockRazor) and are broadcast publicly if not included within 2 blocks. It never trades in front of them; it may backrun one and pays 60 % of that profit to the sender. Nothing is sold or shared. https://backrunshield.com/privacy", 
+  backrun:
+    "backrun does not store IP addresses or signed transactions. For each transaction it records the transaction hash and whether each route accepted it; route logs are kept for up to 15 days. Transactions are sent privately (not to the public mempool) to Flashbots Protect and MEV Blocker on Ethereum, to BNB Chain builders' private RPCs (48 Club, BlockRazor) on BNB Chain, and to a block builder operated with backrun. https://backrun.io/privacy",
+  hostdefi:
+    "HostDeFi's public RPC relay forwards JSON-RPC reads to a rotating pool of upstream nodes; it temporarily records request metadata and client IP addresses for rate limiting and abuse prevention, and does not correlate wallet addresses or build advertising profiles. https://hostdefi.com/validators/",
+  Saxemberg:
+    "No logs, no tracking ever. Temporary logs for rate limiting and threat protection are purged automatically within hours.",
+  daybreak:
+    "Daybreak receives each request's IP address and contents (including signed transactions and queried addresses) to serve it, route transactions and rate limit. This data is kept for no longer than 14 days and is not sold or used for advertising or profiling. https://daybreak-rpc.network/privacy",
+  driftguard:
+    "Zero disk access logging; stateless 200ms block-head consensus routing",
+  blocktailor:
+    "BlockTailor's public RPC runs on our own Ethereum nodes behind an edge proxy. We do not log client IP addresses: rate limiting counts requests per IP in memory only, for a rolling ten-minute window, and the nodes behind the edge never receive the client IP. Request bodies, JSON-RPC methods and URLs are not recorded either. The edge keeps only aggregate counts and anonymous status logs for operations. No accounts, no cookies, no third-party analytics, nothing shared or sold. https://www.blocktailor.com/privacy",
+  thyme:
+    "Thyme Gate's public RPC is served by Thyme Labs' own nodes through our gateway; only Polygon historical state can fall back to public archive endpoints. The client IP address is used only in memory, for per-IP rate limiting over a one-second window: it is not written to logs and is not passed to the nodes or any third party. We keep aggregate counts per chain, method and response status. Error logs can contain the parameters of a failed request, never an IP. No account, no cookies, nothing sold or shared. https://thymelabs.io/privacy",
+  ethras:
+    "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
+  classix:
+    "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
 };
 
 export const extraRpcs = {
   1: {
     rpcs: [
+      {
+        url: "https://eth.backrun.io",
+        tracking: "limited",
+        trackingDetails: privacyStatement.backrun,
+      },
+      {
+        url: "https://xrpc.cl/eth",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/ethereum",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
       {
         url: "https://lb.routeme.sh/rpc/evm/1",
         tracking: "limited",
@@ -284,11 +331,6 @@ export const extraRpcs = {
       },
       // Quicknode -> tracks IP
       {
-        url: "https://go.getblock.io/aefd01aa907c4805ba3c00a9e5b48c6b",
-        tracking: "none",
-        trackingDetails: privacyStatement.getblock,
-      },
-      {
         url: "https://eth-mainnet.nodereal.io/v1/1659dfb40aa24bbb8153a677b98064d7",
         tracking: "yes",
         trackingDetails: privacyStatement.nodereal,
@@ -299,11 +341,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       {
-        url: "https://rpc.ankr.com/eth/c4cc6a8c87ec30258076de433ab2cf3d834228aae3fc4d76087873e4fea11635",
-        tracking: "yes",
-        trackingDetails: privacyStatement.ankr,
-      },
-      {
         url: "wss://ethereum-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
@@ -312,11 +349,6 @@ export const extraRpcs = {
         url: "https://public.1rpc.io/eth",
         tracking: "none",
         trackingDetails: privacyStatement.onerpc,
-      },
-      {
-        url: "https://rpc.builder0x69.io/",
-        tracking: "none",
-        trackingDetails: privacyStatement.builder0x69,
       },
       {
         url: "https://rpc.mevblocker.io",
@@ -360,38 +392,14 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blastapi,
       },
       {
-        url: "https://api.securerpc.com/v1",
-        tracking: "unspecified",
-      },
-      {
-        url: "https://openapi.bitstack.com/v1/wNFxbiJyQsSeLrX8RRCHi7NpRxrlErZk/DjShIqLishPCTB9HiMkPHXjUM9CNM9Na/ETH/mainnet",
-        tracking: "yes",
-        trackingDetails: privacyStatement.bitstack,
-      },
-      {
         url: "https://ethereum-public.nodies.app",
         tracking: "limited",
         trackingDetails: privacyStatement.nodies,
       },
       {
-        url: "https://eth-mainnet-public.unifra.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.unifra,
-      },
-      {
         url: "https://ethereum.public.blockpi.network/v1/rpc/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockpi,
-      },
-      {
-        url: "https://rpc.payload.de",
-        tracking: "none",
-        trackingDetails: privacyStatement.payload,
-      },
-      {
-        url: "https://api.zmok.io/mainnet/oaen6dy8ff6hju9k",
-        tracking: "none",
-        trackingDetails: privacyStatement.zmok,
       },
       {
         url: "https://eth-mainnet.g.alchemy.com/v2/demo",
@@ -408,7 +416,6 @@ export const extraRpcs = {
       "https://ethereumnodelight.app.runonflux.io",
       "https://eth-mainnet.rpcfast.com?api_key=xbhWBI1Wkguk8SNMu1bvvLurPGLXmgwYeC4S6g2H7WdwFigZSmPWVZRxrskEQwIf",
       //"http://18.211.207.34:8545",
-      "https://main-light.eth.linkpool.io",
       {
         url: "https://rpc.eth.gateway.fm",
         tracking: "yes",
@@ -440,11 +447,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       {
-        url: "https://virtual.mainnet.rpc.tenderly.co/7355b215-ef17-4e3e-8f64-d494284ef18a",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tenderly,
-      },
-      {
         url: "https://virtual.mainnet.rpc.tenderly.co/5804dcf7-70e6-4988-b2b0-3672193e0c91",
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
@@ -460,20 +462,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.zan,
       },
       {
-        url: "https://eth-mainnet.diamondswap.org/rpc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.diamondswap,
-      },
-      "https://rpc.notadegen.com/eth",
-      {
         url: "https://eth.merkle.io",
         tracking: "none",
         trackingDetails: privacyStatement.merkle,
-      },
-      {
-        url: "https://rpc.lokibuilder.xyz/wallet",
-        tracking: "none",
-        trackingDetails: privacyStatement.lokibuilder,
       },
       {
         url: "https://services.tokenview.io/vipapi/nodeservice/eth?apikey=qVHq2o6jpaakcw3lRstl",
@@ -481,24 +472,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tokenview,
       },
       {
-        url: "https://eth.nodeconnect.org/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.nodeconnect,
-      },
-      {
-        url: "https://api.stateless.solutions/ethereum/v1/demo",
-        tracking: "none",
-        trackingDetails: privacyStatement.stateless,
-      },
-      {
         url: "https://rpc.polysplit.cloud/v1/chain/1",
         tracking: "none",
         trackingDetails: privacyStatement.polysplit,
-      },
-      {
-        url: "https://public.stackup.sh/api/v1/node/ethereum-mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
       },
       {
         url: "https://ethereum-mainnet.gateway.tatum.io",
@@ -511,34 +487,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nownodes,
       },
       {
-        url: "https://rpc.nodifi.ai/api/rpc/free",
-        tracking: "none",
-        trackingDetails: privacyStatement.nodifi,
-      },
-      {
-        url: "https://rpc.graffiti.farm",
-        tracking: "limited",
-        trackingDetails: privacyStatement.graffiti,
-      },
-      {
-        url: "https://rpc.public.curie.radiumblock.co/http/ethereum",
-        tracking: "none",
-        trackingDetails: privacyStatement.radiumblock,
-      },
-      {
-        url: "https://eth-mainnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
-        tracking: "limited",
-        trackingDetails: privacyStatement["4everland"],
-      },
-      {
         url: "wss://eth-mainnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
         tracking: "limited",
         trackingDetails: privacyStatement["4everland"],
-      },
-      {
-        url: "https://rpc.public.curie.radiumblock.co/ws/ethereum",
-        tracking: "none",
-        trackingDetails: privacyStatement.radiumblock,
       },
       {
         url: "wss://ws-rpc.graffiti.farm",
@@ -546,44 +497,24 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.graffiti,
       },
       {
-        url: "wss://ethereum.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
-      },
-      {
         url: "https://eth.blockrazor.xyz",
         tracking: "none",
         trackingDetails: privacyStatement.BlockRazor,
       },
       {
-        url: "https://endpoints.omniatech.io/v1/eth/mainnet/public",
+        url: "https://eth.blockrazor.xyz/fullprivacy",
         tracking: "none",
-        trackingDetails: privacyStatement.omnia,
+        trackingDetails: privacyStatement.BlockRazor,
       },
       {
-        url: "https://eth1.lava.build",
-        tracking: "yes",
-        trackingDetails: privacyStatement.lava,
-      },
-      {
-        url: "https://0xrpc.io/eth",
+        url: "https://eth.blockrazor.xyz/maxbackrun",
         tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
-        url: "wss://0xrpc.io/eth",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
+        trackingDetails: privacyStatement.BlockRazor,
       },
       {
         url: "https://rpc.owlracle.info/eth/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://ethereum.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://eth.api.onfinality.io/public",
@@ -594,11 +525,6 @@ export const extraRpcs = {
         url: "https://ethereum-json-rpc.stakely.io",
         tracking: "none",
         trackingDetails: privacyStatement.Stakely,
-      },
-      {
-        url: "https://rpc.poolz.finance/eth",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://eth.api.pocket.network",
@@ -627,34 +553,34 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.swiftnodes,
       },
       {
-        url: "https://rpcfree.com/ethereum-rpc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.rpcfree,
-      },
-      {
-        url: "https://gw-aql.tomo.services/v1/ethereum/aql_live_2dba7f55b5cf0f356538a727da2079fe",
-        tracking: "yes",
-        trackingDetails: privacyStatement.agentqlTomo,
-      },
-      {
-        url: "wss://gw-aql.tomo.services/v1/ethereum/aql_live_2dba7f55b5cf0f356538a727da2079fe",
-        tracking: "yes",
-        trackingDetails: privacyStatement.agentqlTomo,
-      },
-      {
         url: "https://rpc-eth.blockmachine.io",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
       },
       {
-        url: "https://eth-rpc.keccak.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
-      },
-      {
         url: "wss://eth.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://rpc.driftguard.live/eth",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://eth.blocktailor.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.blocktailor,
+      },
+      {
+        url: "https://ethereum-mainnet.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
+      },
+      {
+        url: "https://ethras.org/public/ethereum",
+        tracking: "limited",
+        trackingDetails: privacyStatement.ethras,
       },
     ],
   },
@@ -668,6 +594,9 @@ export const extraRpcs = {
       "https://node.eggs.cool",
       "https://node.expanse.tech",
     ],
+  },
+  944: {
+    rpcs: ["https://public-zigchain-evm-rpc.numia.xyz"],
   },
   1975: {
     rpcs: ["https://rpc.onuschain.io"],
@@ -692,6 +621,32 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails:
           "This RPC endpoint may log request metadata (IP address, request method, timestamps) for rate-limiting, abuse prevention, and service reliability purposes.",
+      },
+      {
+        url: "https://rpc.bdagexplorer.com/",
+        tracking: "limited",
+        trackingDetails:
+          "Normal, successful RPC requests are not logged. Only abuse/anomaly events (rate-limit bans, oversized requests, malformed JSON, blocked methods, upstream errors) are logged, recording the client IP and a reason, with no automatic expiry on that log. This endpoint is proxied through Cloudflare, whose own edge network may separately log standard request metadata per their own policies, independent of the origin server.",
+      },
+    ],
+  },
+  1475: {
+    rpcs: [
+      {
+        url: "https://rpc.cmxofficial.com",
+        tracking: "limited",
+        trackingDetails:
+          "Official CRYMAD Chain public RPC operated by CryMadX. Cloudflare sits in front of the endpoint and may process IP addresses and request metadata for rate limiting, abuse prevention and service reliability: https://www.cloudflare.com/privacypolicy/",
+      },
+    ],
+  },
+  7373: {
+    rpcs: [
+      {
+        url: "https://rpcl2.cmxofficial.com",
+        tracking: "limited",
+        trackingDetails:
+          "Official CRYMAD Chain L2 public RPC operated by CryMadX. Cloudflare sits in front of the endpoint and may process IP addresses and request metadata for rate limiting, abuse prevention and service reliability: https://www.cloudflare.com/privacypolicy/",
       },
     ],
   },
@@ -866,11 +821,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       {
-        url: "https://fantom.api.onfinality.io/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.onfinality,
-      },
-      {
         url: "https://fantom-testnet.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
@@ -935,11 +885,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.zan,
       },
       {
-        url: "https://public.stackup.sh/api/v1/node/avalanche-fuji",
-        tracking: "limited",
-        trackingDetails: privacyStatement.zan,
-      },
-      {
         url: "https://avalanche-fuji.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
@@ -948,11 +893,6 @@ export const extraRpcs = {
         url: "wss://avalanche-fuji.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://avalanche-fuji.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
     ],
   },
@@ -1028,10 +968,30 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      {
+        url: "https://polygon-amoy.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
+      },
     ],
   },
   56: {
     rpcs: [
+      {
+        url: "https://bsc.backrun.io",
+        tracking: "limited",
+        trackingDetails: privacyStatement.backrun,
+      },
+      {
+        url: "https://xrpc.cl/bsc",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/bsc",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
       {
         url: "https://lb.routeme.sh/rpc/evm/56",
         tracking: "limited",
@@ -1043,7 +1003,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       "https://bsc-dataseed.bnbchain.org/",
-      "https://bsc.campioneinfrastructure.com",
       "https://bsc-dataseed1.defibit.io/",
       "https://bsc-dataseed1.ninicoin.io/",
       "https://bsc-dataseed2.defibit.io/",
@@ -1056,7 +1015,6 @@ export const extraRpcs = {
       "https://bsc-dataseed2.bnbchain.org/",
       "https://bsc-dataseed3.bnbchain.org/",
       "https://bsc-dataseed4.bnbchain.org/",
-      "https://bsc-dataseed6.dict.life/",
       {
         url: "https://rpc-bsc.48.club",
         tracking: "limited",
@@ -1083,19 +1041,10 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodereal,
       },
       {
-        url: "https://go.getblock.io/cc778cdbdf5c4b028ec9456e0e6c0cf3",
-        tracking: "limited",
-        trackingDetails: privacyStatement.getblock,
-      },
-      "https://bscrpc.com",
-      "https://bsc.rpcgator.com/",
-      {
         url: "https://binance.nodereal.io",
         tracking: "yes",
         trackingDetails: privacyStatement.nodereal,
       },
-      "https://bsc-mainnet.rpcfast.com?api_key=xbhWBI1Wkguk8SNMu1bvvLurPGLXmgwYeC4S6g2H7WdwFigZSmPWVZRxrskEQwIf",
-      "https://nodes.vefinetwork.org/smartchain",
       {
         url: "https://public.1rpc.io/bnb",
         tracking: "none",
@@ -1157,11 +1106,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.polysplit,
       },
       {
-        url: "https://public.stackup.sh/api/v1/node/bsc-mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
-      {
         url: "https://bsc-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
@@ -1172,19 +1116,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nownodes,
       },
       {
-        url: "https://bsc-mainnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
-        tracking: "limited",
-        trackingDetails: privacyStatement["4everland"],
-      },
-      {
         url: "wss://bsc-mainnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
         tracking: "limited",
         trackingDetails: privacyStatement["4everland"],
-      },
-      {
-        url: "wss://bsc.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
       },
       {
         url: "https://bsc.blockrazor.xyz",
@@ -1192,24 +1126,19 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.BlockRazor,
       },
       {
-        url: "https://endpoints.omniatech.io/v1/bsc/mainnet/public",
+        url: "https://bsc.blockrazor.xyz/fullprivacy",
         tracking: "none",
-        trackingDetails: privacyStatement.omnia,
+        trackingDetails: privacyStatement.BlockRazor,
+      },
+      {
+        url: "https://bsc.blockrazor.xyz/maxbackrun",
+        tracking: "none",
+        trackingDetails: privacyStatement.BlockRazor,
       },
       {
         url: "https://rpc.owlracle.info/bsc/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://bsc.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
-        url: "https://rpc.poolz.finance/bsc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://bsc.api.pocket.network",
@@ -1243,26 +1172,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.swiftnodes,
       },
       {
-        url: "https://gw-aql.tomo.services/v1/bnbchain/aql_live_2dba7f55b5cf0f356538a727da2079fe",
-        tracking: "yes",
-        trackingDetails: privacyStatement.agentqlTomo,
-      },
-      {
-        url: "wss://gw-aql.tomo.services/v1/bnbchain/aql_live_2dba7f55b5cf0f356538a727da2079fe",
-        tracking: "yes",
-        trackingDetails: privacyStatement.agentqlTomo,
-      },
-      {
-        url: "https://bsc-rpc.keccak.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
-      },
-      {
-        url: "https://bsc-rpc-public.chainpulse.cc/",
-        tracking: "limited",
-        trackingDetails: privacyStatement.chainpulse,
-      },
-      {
         url: "wss://bsc.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
@@ -1271,6 +1180,21 @@ export const extraRpcs = {
         url: "https://rpc-bsc.blockmachine.io",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://rpc.backrunshield.com",
+        tracking: "limited",
+        trackingDetails: privacyStatement.backrunshield,
+      },
+      {
+        url: "https://bnb-mainnet.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
+      },
+      {
+        url: "https://rpc.driftguard.live/bsc",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -1303,11 +1227,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.zan,
       },
       {
-        url: "https://public.stackup.sh/api/v1/node/bsc-testnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
-      {
         url: "https://bsc-testnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
         tracking: "limited",
         trackingDetails: privacyStatement["4everland"],
@@ -1338,11 +1257,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://bsc-testnet.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://bsc-testnet.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
@@ -1359,6 +1273,16 @@ export const extraRpcs = {
   },
   43114: {
     rpcs: [
+      {
+        url: "https://xrpc.cl/avalanche",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/avalanche",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
       {
         url: "https://lb.routeme.sh/rpc/evm/43114",
         tracking: "limited",
@@ -1403,16 +1327,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://endpoints.omniatech.io/v1/avax/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://avax.meowrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.meowrpc,
-      },
-      {
         url: "https://api.zan.top/avax-mainnet/ext/bc/C/rpc",
         tracking: "limited",
         trackingDetails: privacyStatement.zan,
@@ -1421,11 +1335,6 @@ export const extraRpcs = {
         url: "https://avalanche.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://public.stackup.sh/api/v1/node/avalanche-mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
       },
       {
         url: "https://avax-x-mainnet.gateway.tatum.io",
@@ -1446,16 +1355,6 @@ export const extraRpcs = {
         url: "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc",
         tracking: "yes",
         trackingDetails: privacyStatement.Spectrum,
-      },
-      {
-        url: "https://avalanche.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
-        url: "https://rpc.poolz.finance/avalanche",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://avax.api.pocket.network",
@@ -1484,14 +1383,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tatum,
       },
       {
-        url: "https://avax-rpc.keccak.io",
+        url: "https://rpc.driftguard.live/avax",
         tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
-      },
-      {
-        url: "https://rpc-avalanche.blockmachine.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.blockmachine,
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -1538,11 +1432,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://rpc.fantom.gateway.fm",
-        tracking: "yes",
-        trackingDetails: privacyStatement.gateway,
-      },
-      {
         url: "https://fantom.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
@@ -1551,21 +1440,6 @@ export const extraRpcs = {
         url: "https://fantom-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
-      },
-      {
-        url: "wss://fantom.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/fantom/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://fantom-json-rpc.stakely.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.Stakely,
       },
       {
         url: "https://api.zan.top/ftm-mainnet",
@@ -1578,28 +1452,32 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.owlracle,
       },
       {
-        url: "https://fantom.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://fantom.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
-      },
-      {
-        url: "https://public-ftm-mainnet.fastnode.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.fastnode,
       },
     ],
   },
   137: {
     rpcs: [
       {
+        url: "https://xrpc.cl/polygon",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/polygon",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/137",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
+      },
+      {
+      url: "https://public.blazingnode.com",
+      tracking: "none",
       },
       {
         url: "https://rpc.nodeflare.app/polygon/public",
@@ -1611,7 +1489,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.ankr,
       },
-      "https://polygon-rpc.com",
       {
         url: "https://rpc-mainnet.matic.quiknode.pro",
         tracking: "yes",
@@ -1650,19 +1527,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.alchemy,
       },
       {
-        url: "https://go.getblock.io/02667b699f05444ab2c64f9bff28f027",
-        tracking: "yes",
-        trackingDetails: privacyStatement.getblock,
-      },
-      {
         url: "https://polygon.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
-      },
-      {
-        url: "https://polygon.rpc.blxrbdn.com/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.bloxroute,
       },
       {
         url: "https://polygon.drpc.org",
@@ -1685,24 +1552,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.zan,
       },
       {
-        url: "https://polygon.meowrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.meowrpc,
-      },
-      {
-        url: "https://public.stackup.sh/api/v1/node/polygon-mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
-      {
         url: "https://polygon-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
-      },
-      {
-        url: "https://polygon-mainnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
-        tracking: "limited",
-        trackingDetails: privacyStatement["4everland"],
       },
       {
         url: "wss://polygon-mainnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
@@ -1710,29 +1562,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement["4everland"],
       },
       {
-        url: "https://endpoints.omniatech.io/v1/matic/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://polygon.lava.build",
-        tracking: "yes",
-        trackingDetails: privacyStatement.lava,
-      },
-      {
         url: "https://rpc.owlracle.info/poly/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://polygon.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
-        url: "https://rpc.poolz.finance/polygon",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://poly.api.pocket.network",
@@ -1750,11 +1582,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.swiftnodes,
       },
       {
-        url: "https://rpc.private.mev-x.com/polygon",
-        tracking: "limited",
-        trackingDetails: privacyStatement.mevx,
-      },
-      {
         url: "https://matic.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
@@ -1769,11 +1596,6 @@ export const extraRpcs = {
        tracking: "none",
       },
       {
-        url: "https://polygon-rpc.keccak.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
-      },
-      {
         url: "wss://poly.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
@@ -1782,6 +1604,16 @@ export const extraRpcs = {
         url: "https://rpc-polygon.blockmachine.io/",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://polygon-mainnet.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
+      },
+      {
+        url: "https://rpc.driftguard.live/pol",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -1792,13 +1624,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://rpc.nodeflare.app/cronos/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.nodeflare,
-      },
       "https://evm.cronos.org",
-      "https://cronos-rpc.elk.finance/",
       {
         url: "https://cronos-evm-rpc.publicnode.com",
         tracking: "none",
@@ -1825,13 +1651,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       "https://rpc.vvs.finance",
-      "https://mmf-rpc.xstaking.sg",
       "https://rpc.nebkas.ro",
-      {
-        url: "https://endpoints.omniatech.io/v1/cronos/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
       {
         url: "https://rpc.owlracle.info/cro/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
@@ -1974,11 +1794,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.ankr,
       },
       {
-        url: "https://public-atla-mainnet.fastnode.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.fastnode,
-      },
-      {
         url: "https://rpc.atleta.at.htw.tech",
         tracking: "yes",
         trackingDetails: privacyStatement.Hightower,
@@ -2021,6 +1836,16 @@ export const extraRpcs = {
   42161: {
     rpcs: [
       {
+        url: "https://xrpc.cl/arbitrum",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/arbitrum",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/42161",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
@@ -2037,11 +1862,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onerpc,
       },
       {
-        url: "https://rpc.ankr.com/arbitrum/c4cc6a8c87ec30258076de433ab2cf3d834228aae3fc4d76087873e4fea11635",
-        tracking: "yes",
-        trackingDetails: privacyStatement.ankr,
-      },
-      {
         url: "https://arbitrum-one-public.nodies.app",
         tracking: "limited",
         trackingDetails: privacyStatement.nodies,
@@ -2055,16 +1875,6 @@ export const extraRpcs = {
         url: "https://arbitrum-one.public.blastapi.io",
         tracking: "limited",
         trackingDetails: privacyStatement.blastapi,
-      },
-      {
-        url: "https://arb-mainnet-public.unifra.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.unifra,
-      },
-      {
-        url: "https://rpc.arb1.arbitrum.gateway.fm",
-        tracking: "yes",
-        trackingDetails: privacyStatement.gateway,
       },
       {
         url: "https://arbitrum-one-rpc.publicnode.com",
@@ -2092,11 +1902,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://public.stackup.sh/api/v1/node/arbitrum-one",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
-      {
         url: "https://api.stateless.solutions/arbitrum-one/v1/demo",
         tracking: "none",
         trackingDetails: privacyStatement.stateless,
@@ -2107,29 +1912,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       {
-        url: "wss://arbitrum.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/arbitrum/one/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://arb1.lava.build",
-        tracking: "yes",
-        trackingDetails: privacyStatement.lava,
-      },
-      {
         url: "https://rpc.owlracle.info/arb/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://arbitrum.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://arbitrum.api.onfinality.io/public",
@@ -2140,11 +1925,6 @@ export const extraRpcs = {
         url: "https://arb-one-mainnet.gateway.tatum.io/",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
-      },
-      {
-        url: "https://rpc.poolz.finance/arbitrum",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://arb-one.api.pocket.network",
@@ -2188,14 +1968,19 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tatum,
       },
       {
-        url: "https://arb-rpc.keccak.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
-      },
-      {
         url: "https://rpc-arbitrum.blockmachine.io/",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://rpc.driftguard.live/arb",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://arbitrum.daybreak-rpc.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.daybreak,
       },
     ],
   },
@@ -2235,11 +2020,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://rpc.nodeflare.app/nova/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.nodeflare,
-      },
       "https://nova.arbitrum.io/rpc",
       {
         url: "https://arbitrum-nova.public.blastapi.io",
@@ -2272,11 +2052,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       {
-        url: "https://arbnova-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}",
-        tracking: "yes",
-        trackingDetails: privacyStatement.alchemy,
-      },
-      {
         url: "https://${QUICKNODE_IDENTIFIER}.nova-mainnet.quiknode.pro/${QUICKNODE_API_KEY}",
         tracking: "yes",
         trackingDetails: privacyStatement.quicknode,
@@ -2291,6 +2066,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      {
+        url: "https://rpc.driftguard.live/nova",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
+      },
     ],
   },
   421614: {
@@ -2304,11 +2084,6 @@ export const extraRpcs = {
         url: "https://endpoints.omniatech.io/v1/arbitrum/sepolia/public",
         tracking: "none",
         trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://public.stackup.sh/api/v1/node/arbitrum-sepolia",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
       },
       {
         url: "https://arbitrum-sepolia.gateway.tenderly.co",
@@ -2334,11 +2109,6 @@ export const extraRpcs = {
         url: "wss://arbitrum-sepolia.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://arbitrum-sepolia.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://arbitrum-sepolia-testnet.api.pocket.network",
@@ -2371,11 +2141,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodies,
       },
       {
-        url: "https://go.getblock.io/d7094dbd80ab474ba7042603fe912332",
-        tracking: "none",
-        trackingDetails: privacyStatement.getblock,
-      },
-      {
         url: "https://klaytn.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
@@ -2394,11 +2159,6 @@ export const extraRpcs = {
         url: "https://rpc.ankr.com/kaia",
         tracking: "limited",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://kaia.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://kaia-mainnet.gateway.tatum.io/",
@@ -2426,11 +2186,6 @@ export const extraRpcs = {
         url: "https://public.1rpc.io/one",
         tracking: "none",
         trackingDetails: privacyStatement.onerpc,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/harmony/mainnet-0/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
       },
       {
         url: "https://harmony-0.drpc.org",
@@ -2496,24 +2251,12 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc.blast.io",
-      "https://blast.din.dev/rpc",
       "https://blastl2-mainnet.public.blastapi.io",
       "https://li-fi-blast.intustechno.workers.dev/rpc",
       {
         url: "https://rpc.ankr.com/blast",
         tracking: "limited",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://blast.gasswap.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.gasswap,
-      },
-      {
-        url: "wss://blast.gasswap.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.gasswap,
       },
 
       {
@@ -2542,16 +2285,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       {
-        url: "wss://blast.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/blast/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
         url: "https://rpc.owlracle.info/blast/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
@@ -2560,11 +2293,6 @@ export const extraRpcs = {
         url: "https://blast-public.nodies.app",
         tracking: "limited",
         trackingDetails: privacyStatement.nodies,
-      },
-      {
-        url: "https://blast.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://blast.api.pocket.network",
@@ -2592,6 +2320,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
+      {
+        url: "https://rpc.driftguard.live/blast",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
+      },
     ],
   },
   5611: {
@@ -2600,11 +2333,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/5611",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://opbnb-testnet.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://opbnb-testnet.drpc.org",
@@ -2660,11 +2388,6 @@ export const extraRpcs = {
         url: "wss://opbnb-mainnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
         tracking: "limited",
         trackingDetails: privacyStatement["4everland"],
-      },
-      {
-        url: "https://opbnb.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://opbnb.api.pocket.network",
@@ -2958,6 +2681,16 @@ export const extraRpcs = {
   10: {
     rpcs: [
       {
+        url: "https://xrpc.cl/optimism",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/optimism",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/10",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
@@ -2999,11 +2732,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://rpc.optimism.gateway.fm",
-        tracking: "yes",
-        trackingDetails: privacyStatement.gateway,
-      },
-      {
         url: "https://optimism-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
@@ -3012,11 +2740,6 @@ export const extraRpcs = {
         url: "wss://optimism-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
-      },
-      {
-        url: "https://optimism.meowrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.meowrpc,
       },
       {
         url: "https://api.zan.top/opt-mainnet",
@@ -3044,24 +2767,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.stateless,
       },
       {
-        url: "https://public.stackup.sh/api/v1/node/optimism-mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
-      {
         url: "https://optimism-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
-      },
-      {
-        url: "https://go.getblock.io/e8a75f8dcf614861becfbcb185be6eb4",
-        tracking: "yes",
-        trackingDetails: privacyStatement.getblock,
-      },
-      {
-        url: "https://opt-mainnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
-        tracking: "limited",
-        trackingDetails: privacyStatement["4everland"],
       },
       {
         url: "wss://opt-mainnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
@@ -3069,29 +2777,14 @@ export const extraRpcs = {
         trackingDetails: privacyStatement["4everland"],
       },
       {
-        url: "https://endpoints.omniatech.io/v1/op/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
         url: "https://rpc.buildbear.io/esquivelfabian/",
         tracking: "yes",
         trackingDetails: privacyStatement.buildbear,
       },
       {
-        url: "https://optimism.lava.build",
-        tracking: "yes",
-        trackingDetails: privacyStatement.lava,
-      },
-      {
         url: "https://rpc.owlracle.info/opt/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://optimism.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://op.api.pocket.network",
@@ -3120,11 +2813,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.swiftnodes,
       },
       {
-        url: "https://op-rpc.keccak.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
-      },
-      {
         url: "wss://op.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
@@ -3133,6 +2821,16 @@ export const extraRpcs = {
         url: "https://rpc-optimism.blockmachine.io/",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://optimism-mainnet.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
+      },
+      {
+        url: "https://rpc.driftguard.live/op",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -3144,11 +2842,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://sepolia.optimism.io",
-      {
-        url: "https://public.stackup.sh/api/v1/node/optimism-sepolia",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
       {
         url: "https://endpoints.omniatech.io/v1/op/sepolia/public",
         tracking: "none",
@@ -3175,11 +2868,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://optimism-sepolia.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://op-sepolia-testnet.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
@@ -3187,7 +2875,10 @@ export const extraRpcs = {
     ],
   },
   2330: {
-    rpcs: ["https://rpc.wattxchange.app"],
+    rpcs: [
+          "https://rpc.wattxchange.app",
+          "https://alt-rpc.minethepla.net",
+          ],
   },
   1773: {
     rpcs: ["http://138.197.152.181:8245"],
@@ -3209,12 +2900,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blockpi,
       },
       "https://rpc-merlin.rockx.com",
-      "https://merlin-mainnet-enterprise.unifra.io",
-      {
-        url: "https://endpoints.omniatech.io/v1/merlin/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
       {
         url: "https://endpoints.omniatech.io/v1/merlin/mainnet/public",
         tracking: "none",
@@ -3315,7 +3000,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       "https://api.blockeden.xyz/metis/67nCBdZQSH9z3YqDDjdm",
-      "https://metis.rpc.hypersync.xyz/",
 
       {
         url: "https://rpc.swiftnodes.io/rpc/metis",
@@ -3392,11 +3076,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://endpoints.omniatech.io/v1/gnosis/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
         url: "https://gnosis-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
@@ -3417,19 +3096,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tatum,
       },
       {
-        url: "https://gnosis.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://gnosis.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
-      },
-      {
-        url: "https://public-gno-mainnet.fastnode.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.fastnode,
       },
       {
         url: "wss://gnosis.drpc.org",
@@ -3476,11 +3145,6 @@ export const extraRpcs = {
         url: " https://endpoints.omniatech.io/v1/gnosis/chiado/public",
         tracking: "none",
         trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://gnosis-chiado.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
     ],
   },
@@ -3671,7 +3335,12 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc.telos.net",
+      {
+        url: "https://rpc.telos.net",
+        tracking: "limited",
+        trackingDetails:
+          "Requests pass through Cloudflare, which processes end-user IP addresses and traffic metadata for security, routing, and analytics. The RPC origins also retain limited HTTP request metadata.",
+      },
       {
         url: "https://public.1rpc.io/telos/evm",
         tracking: "none",
@@ -3691,11 +3360,6 @@ export const extraRpcs = {
         url: "https://rpc.ankr.com/telos",
         tracking: "limited",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://rpc.poolz.finance/telos",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
     ],
   },
@@ -3801,16 +3465,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.radiumblock,
       },
       {
-        url: "https://moonbeam.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "wss://moonbeam.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
-      },
-      {
         url: "https://rpc.poolz.finance/moonbeam",
         tracking: "limited",
         trackingDetails: privacyStatement.poolz,
@@ -3881,7 +3535,6 @@ export const extraRpcs = {
       "https://babel-api.mainnet.iotex.one",
       "https://babel-api.fastblocks.io",
       "https://rpc.depinscan.io/iotex",
-      "https://rpc.chainanalytics.org/iotex",
       // {
       //   url: "https://iotexrpc.com",
       //   tracking: "limited",
@@ -4070,7 +3723,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://songbird-api.flare.network/ext/C/rpc",
-      "https://rpc.ftso.au/songbird",
       "https://songbird.solidifi.app/ext/C/rpc",
       {
         url: "https://flare-songbird.gateway.tatum.io",
@@ -4096,11 +3748,6 @@ export const extraRpcs = {
         url: "https://fuse-mainnet.chainstacklabs.com",
         tracking: "yes",
         trackingDetails: privacyStatement.chainstack,
-      },
-      {
-        url: "https://fuse.api.onfinality.io/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.onfinality,
       },
       {
         url: "https://fuse.liquify.com",
@@ -4214,16 +3861,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://astar-rpc.dwellir.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.dwellir,
-      },
-      {
-        url: "wss://astar-rpc.dwellir.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.dwellir,
-      },
-      {
         url: "https://astar.public.curie.radiumblock.co/http",
         tracking: "none",
         trackingDetails: privacyStatement.radiumblock,
@@ -4285,9 +3922,7 @@ export const extraRpcs = {
       "https://api.elastos.io/esc",
       "https://api.trinity-tech.io/esc",
       "https://api2.elastos.io/esc",
-      "https://api2.elastos.net/esc",
       "https://api2.elastos.io/eth",
-      "https://api2.elastos.net/eth",
       "https://rpc.glidefinance.io/",
     ],
   },
@@ -4299,11 +3934,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://rpc.meter.io",
-      {
-        url: "https://rpc-meter.jellypool.xyz/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.jellypool,
-      },
     ],
   },
   5551: {
@@ -4363,9 +3993,6 @@ export const extraRpcs = {
       },
     ],
   },
-  8: {
-    rpcs: ["https://rpc.octano.dev"],
-  },
   5050: {
     rpcs: ["https://rpc.liquidchain.net/", "https://rpc.xlcscan.com/"],
   },
@@ -4398,11 +4025,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       {
-        url: "https://palm-mainnet.infura.io/v3/3a961d6501e54add9a41aa53f15de99b",
-        tracking: "limited",
-        trackingDetails: privacyStatement.infura,
-      },
-      {
         url: "https://palm-mainnet.public.blastapi.io",
         tracking: "limited",
         trackingDetails: privacyStatement.blastapi,
@@ -4431,7 +4053,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://api.metadium.com/dev",
     ],
   },
   14: {
@@ -4520,9 +4141,6 @@ export const extraRpcs = {
       },
     ],
   },
-  22: {
-    rpcs: ["https://api.trinity-tech.io/eid", "https://api.elastos.io/eid"],
-  },
   24: {
     rpcs: ["https://rpc.kardiachain.io"],
   },
@@ -4532,11 +4150,6 @@ export const extraRpcs = {
   },
   29: {
     rpcs: [
-      {
-        url: "https://lb.routeme.sh/rpc/evm/29",
-        tracking: "limited",
-        trackingDetails: privacyStatement.routemesh,
-      },
       "https://rpc.genesisl1.org",
       "https://evm.gl1infra.online",
       "https://api.lcserve.net",
@@ -4586,7 +4199,6 @@ export const extraRpcs = {
       "https://rpc.xdc.org",
       "https://rpc.xdc.network",
       "https://earpc.xinfin.network/",
-      "https://erpc.xinfin.network/",
       "wss://ews.xinfin.network/ws",
       {
         url: "https://rpc.ankr.com/xdc",
@@ -4603,6 +4215,16 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.dwellir,
       },
+      {
+        url: "https://rpc.plugin.global/xdcmainnet",
+        tracking: "none",
+        trackingDetails: privacyStatement.pluginrpc,
+      },
+      {
+        url: "wss://rpc.plugin.global/ws/xdcmainnet",
+        tracking: "none",
+        trackingDetails: privacyStatement.pluginrpc,
+      },
     ],
   },
   51: {
@@ -4611,12 +4233,21 @@ export const extraRpcs = {
       "https://apothem.xdcrpc.com",
       "https://rpc.ankr.com/xdc_testnet",
       "https://earpc.apothem.network/",
-      "https://erpc.apothem.network/",
       "wss://eaws.apothem.network/",
       {
         url: "https://xdc-testnet.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://rpc.plugin.global/xdcapothem",
+        tracking: "none",
+        trackingDetails: privacyStatement.pluginrpc,
+      },
+      {
+        url: "wss://rpc.plugin.global/ws/xdcapothem",
+        tracking: "none",
+        trackingDetails: privacyStatement.pluginrpc,
       },
     ],
   },
@@ -4677,19 +4308,9 @@ export const extraRpcs = {
       },
       "https://etc.etcdesktop.com",
       {
-        url: "https://etc.rivet.link",
+        url: "https://rpc.etcmc.xyz",
         tracking: "none",
-        trackingDetails: privacyStatement.rivet,
-      },
-      {
-        url: "https://0xrpc.io/etc",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
-        url: "wss://0xrpc.io/etc",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
+        trackingDetails: privacyStatement.etcmc,
       },
       {
         url: "https://ethereum-classic-mainnet.gateway.tatum.io/",
@@ -4701,6 +4322,11 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/etc",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
+      },
+      {
+        url: "https://rpc.classix.dev",
+        tracking: "yes",
+        trackingDetails: privacyStatement.classix,
       },
     ],
   },
@@ -4720,16 +4346,6 @@ export const extraRpcs = {
         url: "https://geth-mordor.etc-network.info",
         tracking: "limited",
         trackingDetails: privacyStatement.etcnetworkinfo,
-      },
-      {
-        url: "https://0xrpc.io/mordor",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
-        url: "wss://0xrpc.io/mordor",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
       },
     ],
   },
@@ -4951,9 +4567,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onerpc,
       },
       "https://manta-pacific-gascap.calderachain.xyz/http",
-      "https://www.tencentcloud-rpc.com/v2/manta/manta-rpc",
       "https://r1.pacific.manta.systems/http",
-      "https://manta.nirvanalabs.xyz/mantapublic",
       "https://manta-pacific.calderachain.xyz/http",
       "wss://manta-pacific.calderachain.xyz/ws",
       {
@@ -4965,11 +4579,6 @@ export const extraRpcs = {
         url: "wss://manta-pacific.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/manta-pacific/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
       },
       {
         url: "https://manta-pacific-mainnet.rpc.sentio.xyz",
@@ -5000,13 +4609,13 @@ export const extraRpcs = {
   70: {
     rpcs: ["https://http-mainnet.hoosmartchain.com"],
   },
+  210: {
+    rpcs: ["https://rpc.bitnetmoney.org", "https://rpc.bitnetmoney.com", "https://rpc.bitnet-community.org"],
+  },
   211: {
     rpcs: [],
     websiteDead: true,
     rpcWorking: false,
-  },
-  222: {
-    rpcs: ["https://blockchain-api-mainnet.permission.io/rpc"],
   },
   258: {
     rpcs: [],
@@ -5041,6 +4650,12 @@ export const extraRpcs = {
         url: "https://rpc.pulsechain.com",
         tracking: "none",
         trackingDetails: privacyStatement.pulsechain,
+      },
+      {
+        url: "https://pls-rpc369.xyz",
+        tracking: "limited",
+        trackingDetails:
+          "No IP addresses or user identifiers are stored. Transactions you submit are forwarded to public RPC providers and to the operator's own PulseChain node, which can see them. Rate limited.",
       },
       "https://rpc.gigatheminter.com",
       "https://rpc-pulsechain.g4mm4.io",
@@ -5087,11 +4702,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.PulseChainRpc,
       },
       {
-        url: "https://rpc.pulsechainstats.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.pulsechainstats,
-      },
-      {
         url: "https://rpc.hairylabs.io",
         tracking: "none",
         trackingDetails: privacyStatement.hairylabs,
@@ -5120,6 +4730,22 @@ export const extraRpcs = {
         url: "https://rpc.pulseheartbeat.com",
         tracking: "none",
         trackingDetails: "PulseHeartBeat RPC does not track, log, or store user data.",
+      },
+      {
+        url: "https://rpc.levko.io",
+        tracking: "none",
+        trackingDetails: privacyStatement.levko,
+      },
+      {
+        url: "https://builder.pulsonic.cloud/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.pulsonic,
+      },
+      {
+        url: "https://rpc.yeponpulse.com",
+        tracking: "limited",
+        trackingDetails:
+          "Yep on Pulse RPC sets no cookies and runs no analytics. Request bodies (wallet addresses, transactions) are not logged. Standard web server logs (IP address, time, user agent) are kept for 14 days for rate limiting and abuse protection, then deleted. Requests are relayed via Cloudflare to public PulseChain RPC providers. https://rpc.yeponpulse.com/privacy",
       },
     ],
   },
@@ -5159,7 +4785,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://eth-rpc-karura.aca-staging.network",
       "https://rpc.evm.karura.network",
       {
         url: "https://karura.api.onfinality.io/public",
@@ -5182,7 +4807,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://eth-rpc-acala.aca-staging.network",
       "https://rpc.evm.acala.network",
     ],
   },
@@ -5285,7 +4909,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://evm.confluxrpc.com",
-      "https://conflux-espace-public.unifra.io",
       {
         url: "https://conflux-espace.blockpi.network/v1/rpc/public",
         tracking: "limited",
@@ -5396,22 +5019,17 @@ export const extraRpcs = {
   324: {
     rpcs: [
       {
+        url: "https://rpc.hostdefi.com/api/rpc/zksync-era",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/324",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
       "https://mainnet.era.zksync.io",
       "https://li-fi-redirect.intustechno.workers.dev/rpc",
-      {
-        url: "https://go.getblock.io/f76c09905def4618a34946bf71851542",
-        tracking: "limited",
-        trackingDetails: privacyStatement.getblock,
-      },
-      {
-        url: "https://zksync.meowrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.meowrpc,
-      },
       {
         url: "https://zksync.drpc.org",
         tracking: "none",
@@ -5421,11 +5039,6 @@ export const extraRpcs = {
         url: "https://public.1rpc.io/zksync2-era",
         tracking: "none",
         trackingDetails: privacyStatement.onerpc,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/zksync-era/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
       },
       {
         url: "https://api.zan.top/zksync-mainnet",
@@ -5467,10 +5080,16 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
+      {
+        url: "https://rpc.driftguard.live/zksync",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
+      },
     ],
   },
   196: {
     rpcs: [
+      "https://xlayerrpc.okx.com",
       {
         url: "https://lb.routeme.sh/rpc/evm/196",
         tracking: "limited",
@@ -5482,7 +5101,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       "https://rpc.xlayer.tech",
-      "https://xlayerrpc.okx.com",
       {
         url: "https://endpoints.omniatech.io/v1/xlayer/mainnet/public",
         tracking: "none",
@@ -5502,11 +5120,6 @@ export const extraRpcs = {
         url: "https://rpc.ankr.com/xlayer",
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://xlayer.rpc.blxrbdn.com",
-        tracking: "yes",
-        trackingDetails: privacyStatement.bloxroute,
       },
       {
         url: "https://xlayer-mainnet.rpc.sentio.xyz",
@@ -5665,7 +5278,6 @@ export const extraRpcs = {
       "https://rpc.dogechain.dog",
       "https://rpc-us.dogechain.dog",
       "https://rpc-sg.dogechain.dog",
-      "https://rpc.dogechain.dog",
       "https://rpc01-sg.dogechain.dog",
       "https://rpc02-sg.dogechain.dog",
       "https://rpc03-sg.dogechain.dog",
@@ -5760,11 +5372,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.ankr,
       },
       {
-        url: "https://tac.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://tac.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
@@ -5855,6 +5462,9 @@ export const extraRpcs = {
   2028: {
     rpcs: ["https://rpc.armascan.io"],
   },
+  2061: {
+    rpcs: ["https://public-zigchain-testnet-evm-rpc.numia.xyz"],
+  },
   2077: {
     rpcs: ["http://rpc.qkacoin.org:8548"],
   },
@@ -5907,11 +5517,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       {
-        url: "https://evm.kava.chainstacklabs.com",
-        tracking: "yes",
-        trackingDetails: privacyStatement.chainstack,
-      },
-      {
         url: "wss://wevm.kava.chainstacklabs.com",
         tracking: "yes",
         trackingDetails: privacyStatement.chainstack,
@@ -5935,16 +5540,6 @@ export const extraRpcs = {
         url: "wss://kava.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://node.histori.xyz/kava-mainnet/8ry9f6t9dct1se2hlagxnd9n2a",
-        tracking: "none",
-        trackingDetails: privacyStatement.Histori,
-      },
-      {
-        url: "https://kava.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://kava.api.pocket.network",
@@ -6007,11 +5602,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://rpc.nodeflare.app/mantle/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.nodeflare,
-      },
       "https://rpc.mantle.xyz",
       {
         url: "https://mantle-mainnet.public.blastapi.io",
@@ -6059,19 +5649,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.zan,
       },
       {
-        url: "https://endpoints.omniatech.io/v1/mantle/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
         url: "https://rpc.owlracle.info/mantle/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://mantle.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://mantle.api.pocket.network",
@@ -6093,6 +5673,11 @@ export const extraRpcs = {
         url: "https://rpc-mantle.blockmachine.io",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://rpc.driftguard.live/mantle",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -6224,7 +5809,6 @@ export const extraRpcs = {
       "https://rpc-evm.testnet.evmos.dragonstake.io",
       "https://evmos-testnet-rpc.stake-town.com",
       "https://evmos-testnet-jsonrpc.stake-town.com",
-      "https://api.evmos-test.theamsolutions.info",
       "https://jsonrpc-t.evmos.nodestake.top",
       "https://evmos-testnet-jsonrpc.autostake.com",
       "https://evmos-testnet-jsonrpc.alkadeta.com",
@@ -6384,16 +5968,6 @@ export const extraRpcs = {
       },
       "https://node1.mintme.com",
       "https://node.1000x.ch",
-      {
-        url: "https://0xrpc.io/mint",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
-        url: "wss://0xrpc.io/mint",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
     ],
   },
   31102: {
@@ -6405,14 +5979,6 @@ export const extraRpcs = {
   32520: {
     rpcs: [
       "https://rpc-bitgert.icecreamswap.com",
-      "https://nodes.vefinetwork.org/bitgert",
-      "https://flux-rpc.brisescan.com",
-      "https://flux-rpc1.brisescan.com",
-      "https://flux-rpc2.brisescan.com",
-      "https://rpc-1.chainrpc.com",
-      "https://rpc-2.chainrpc.com",
-      "https://node1.serverrpc.com",
-      "https://node2.serverrpc.com",
     ],
   },
   39797: {
@@ -6511,12 +6077,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc.notadegen.com/base/sepolia",
-      {
-        url: "https://public.stackup.sh/api/v1/node/base-sepolia",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
       {
         url: "https://base-sepolia.gateway.tenderly.co",
         tracking: "yes",
@@ -6536,11 +6096,6 @@ export const extraRpcs = {
         url: "https://base-sepolia-public.nodies.app",
         tracking: "limited",
         trackingDetails: privacyStatement.nodies,
-      },
-      {
-        url: "https://base-sepolia.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://base-sepolia.api.onfinality.io/public",
@@ -6596,6 +6151,16 @@ export const extraRpcs = {
   8453: {
     rpcs: [
       {
+        url: "https://xrpc.cl/base",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "https://rpc.hostdefi.com/api/rpc/base",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/8453",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
@@ -6606,13 +6171,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       "https://mainnet.base.org",
-      "https://developer-access-mainnet.base.org",
       "https://li-fi-base.intustechno.workers.dev/rpc",
-      {
-        url: "https://base-mainnet.diamondswap.org/rpc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.diamondswap,
-      },
       {
         url: "https://base.public.blockpi.network/v1/rpc/public",
         tracking: "limited",
@@ -6648,7 +6207,6 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
       },
-      "https://rpc.notadegen.com/base",
       {
         url: "https://base-rpc.publicnode.com",
         tracking: "none",
@@ -6660,19 +6218,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       {
-        url: "https://base.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
-      },
-      {
         url: "https://base.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
-      },
-      {
-        url: "https://public.stackup.sh/api/v1/node/base-mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
       },
       {
         url: "https://base-mainnet.gateway.tatum.io",
@@ -6680,24 +6228,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tatum,
       },
       {
-        url: "wss://base.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
-      },
-      {
         url: "https://api.zan.top/base-mainnet",
         tracking: "limited",
         trackingDetails: privacyStatement.zan,
-      },
-      {
-        url: "https://endpoints.omniatech.io/v1/base/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://base.lava.build",
-        tracking: "yes",
-        trackingDetails: privacyStatement.lava,
       },
       {
         url: "https://rpc.numa.network/base",
@@ -6708,16 +6241,6 @@ export const extraRpcs = {
         url: "https://rpc.owlracle.info/base/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://base.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
-        url: "https://rpc.poolz.finance/base",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://base.api.pocket.network",
@@ -6745,11 +6268,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://rpcbase.hairylabs.io/rpc",
-        tracking: "none",
-        trackingDetails: privacyStatement.hairylabs,
-      },
-      {
         url: "https://base.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
@@ -6766,14 +6284,29 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.rpcfree,
       },
       {
-        url: "https://base-rpc.keccak.io",
+        url: "https://rpc.degenprotocol.io/base",
         tracking: "none",
-        trackingDetails: privacyStatement.keccakio,
+        trackingDetails: privacyStatement.degenprotocol,
       },
       {
         url: "wss://base.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://rpc-base.blockmachine.io",
+        tracking: "none",
+        trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://base.daybreak-rpc.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.daybreak,
+      },
+      {
+        url: "https://rpc.driftguard.live/base",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -6952,21 +6485,20 @@ export const extraRpcs = {
   534352: {
     rpcs: [
       {
+        url: "https://rpc.hostdefi.com/api/rpc/scroll",
+        tracking: "limited",
+        trackingDetails: privacyStatement.hostdefi,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/534352",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
       "https://rpc.scroll.io",
-      "https://rpc-scroll.icecreamswap.com",
       {
         url: "https://scroll-mainnet.public.blastapi.io/",
         tracking: "limited",
         trackingDetails: privacyStatement.blastapi,
-      },
-      {
-        url: "https://scroll-mainnet-public.unifra.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.unifra,
       },
       {
         url: "https://public.1rpc.io/scroll",
@@ -6994,24 +6526,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodies,
       },
       {
-        url: "https://endpoints.omniatech.io/v1/scroll/mainnet/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
         url: "https://rpc.ankr.com/scroll",
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://scroll.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
-        url: "https://scroll.api.pocket.network",
-        tracking: "none",
-        trackingDetails: privacyStatement.pokt,
       },
       {
         url: "https://api-scroll-mainnet.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
@@ -7038,6 +6555,11 @@ export const extraRpcs = {
         url: "https://rpc-scroll.blockmachine.io",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://rpc.driftguard.live/scroll",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -7107,6 +6629,11 @@ export const extraRpcs = {
   11155111: {
     rpcs: [
       {
+        url: "https://xrpc.cl/sepolia",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/11155111",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
@@ -7122,11 +6649,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blastapi,
       },
       {
-        url: "https://eth-sepolia-public.unifra.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.unifra,
-      },
-      {
         url: "https://sepolia.gateway.tenderly.co",
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
@@ -7137,21 +6659,10 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       {
-        url: "https://sphinx.shardeum.org/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.shardeum,
-      },
-      {
-        url: "https://dapps.shardeum.org/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.shardeum,
-      },
-      {
         url: "https://api.zan.top/eth-sepolia",
         tracking: "limited",
         trackingDetails: privacyStatement.zan,
       },
-      "https://rpc.notadegen.com/eth/sepolia",
       {
         url: "https://ethereum-sepolia-rpc.publicnode.com",
         tracking: "none",
@@ -7173,19 +6684,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       {
-        url: "https://public.stackup.sh/api/v1/node/ethereum-sepolia",
-        tracking: "limited",
-        trackingDetails: privacyStatement.stackup,
-      },
-      {
         url: "https://ethereum-sepolia-public.nodies.app",
         tracking: "limited",
         trackingDetails: privacyStatement.nodies,
-      },
-      {
-        url: "https://eth-testnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
-        tracking: "limited",
-        trackingDetails: privacyStatement["4everland"],
       },
       {
         url: "wss://eth-testnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
@@ -7193,29 +6694,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement["4everland"],
       },
       {
-        url: "https://endpoints.omniatech.io/v1/eth/sepolia/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://0xrpc.io/sep",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
-        url: "wss://0xrpc.io/sep",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
         url: "https://rpc.owlracle.info/sepolia/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://ethereum-sepolia.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://ethereum-sepolia.gateway.tatum.io/",
@@ -7236,6 +6717,11 @@ export const extraRpcs = {
         url: "wss://eth-sepolia-testnet.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://ethereum-sepolia.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
       },
     ],
   },
@@ -7359,7 +6845,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://palm-testnet.infura.io/v3/${INFURA_API_KEY}",
-      "https://palm-testnet.public.blastapi.io",
       {
         url: "https://palm-testnet.public.blastapi.io",
         tracking: "limited",
@@ -7610,11 +7095,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.ChainUpCloud,
       },
-      {
-        url: "https://infura.sftproject.io/filecoin/rpc/v1",
-        tracking: "yes",
-        trackingDetails: privacyStatement.SFTProtocol,
-      },
       "https://api.chain.love/rpc/v1",
       {
         url: "https://filecoin.drpc.org",
@@ -7652,7 +7132,6 @@ export const extraRpcs = {
   },
   50001: {
     rpcs: [
-      "https://rpc.oracle.liveplex.io",
       {
         url: "https://rpc.oracle.liveplex.io",
         tracking: "yes",
@@ -7751,11 +7230,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://rpc.nodeflare.app/linea/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.nodeflare,
-      },
       "https://rpc.linea.build",
       {
         url: "https://public.1rpc.io/linea",
@@ -7768,29 +7242,14 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://linea.decubate.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.decubate,
-      },
-      {
         url: "https://rpc.owlracle.info/linea/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
       },
       {
-        url: "https://linea.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://linea.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
-      },
-      {
-        url: "https://rpc.poolz.finance/linea",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://api-linea-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
@@ -7812,6 +7271,11 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/linea",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
+      },
+      {
+        url: "https://rpc.driftguard.live/linea",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -7913,11 +7377,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.omnia,
       },
       {
-        url: "https://rpc.ankr.com/scroll_sepolia_testnet",
-        tracking: "none",
-        trackingDetails: privacyStatement.ankr,
-      },
-      {
         url: "https://scroll-sepolia.therpc.io",
         tracking: "limited",
         trackingDetails: privacyStatement.therpc,
@@ -7989,7 +7448,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc.jfinchain.com",
       {
         url: "https://rpc.jfinchain.com",
         tracking: "limited",
@@ -8028,16 +7486,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.ankr,
       },
       {
-        url: "https://rpc.taiko.tools",
-        tracking: "none",
-        trackingDetails: privacyStatement.taikotools,
-      },
-      {
-        url: "https://taiko-mainnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
-        tracking: "limited",
-        trackingDetails: privacyStatement["4everland"],
-      },
-      {
         url: "wss://taiko-mainnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
         tracking: "limited",
         trackingDetails: privacyStatement["4everland"],
@@ -8053,24 +7501,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://taiko-mainnet.rpc.porters.xyz/taiko-public",
-        tracking: "none",
-        trackingDetails: privacyStatement.porters,
-      },
-      {
         url: "https://taiko-mainnet.gateway.tenderly.co",
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
-      },
-      {
-        url: "https://taiko-json-rpc.stakely.io/",
-        tracking: "none",
-        trackingDetails: privacyStatement.Stakely,
-      },
-      {
-        url: "https://taiko.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://taiko.api.pocket.network",
@@ -8209,8 +7642,6 @@ export const extraRpcs = {
       },
       "wss://rpc.rollux.com/wss",
       "https://rpc.rollux.com",
-      "https://rollux.rpc.syscoin.org",
-      "wss://rollux.rpc.syscoin.org/wss",
       {
         url: "https://rpc.ankr.com/rollux",
         tracking: "none",
@@ -8420,6 +7851,11 @@ export const extraRpcs = {
       },
       "https://rpc.elysiumchain.tech/",
       "https://rpc.elysiumchain.us/",
+      {
+        url: "https://elysium.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
     ],
   },
   1342: {
@@ -8446,6 +7882,21 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://rpc.atlantischain.network/",
+      {
+        url: "https://rpc-elysium-testnet.globalstake.io/",
+        tracking: "none",
+        trackingDetails: privacyStatement.GlobalStake,
+      },
+      {
+        url: "wss://rpc-robinhood.globalstake.io/ws",
+        tracking: "none",
+        trackingDetails: privacyStatement.GlobalStake,
+      },
+      {
+        url: "https://robinhood.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
     ],
   },
   6363: {
@@ -8618,9 +8069,6 @@ export const extraRpcs = {
       "https://dymension-evm.kynraze.com",
       "https://dymension.drpc.org",
       "wss://dymension.drpc.org",
-      "https://rpc.mainnet.dymension.aviaone.com",
-      "https://evm.rpc.mainnet.dymension.aviaone.com",
-      "wss://evm.webSocket.mainnet.dymension.aviaone.com",
       {
         url: "https://dymension.api.onfinality.io/public",
         tracking: "limited",
@@ -8870,7 +8318,6 @@ export const extraRpcs = {
       },
       "https://rpc.bsquared.network",
       "https://b2-mainnet.alt.technology",
-      "https://b2-mainnet-public.s.chainbase.com",
       "https://mainnet.b2-rpc.com",
       {
         url: "https://b2-mainnet.rpc.sentio.xyz",
@@ -8878,9 +8325,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.sentio,
       },
     ],
-  },
-  2014: {
-    rpcs: ["https://rpc.nowscan.io"],
   },
   16180: {
     rpcs: ["https://subnets.avax.network/plyr/mainnet/rpc"],
@@ -8965,7 +8409,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc-v2.powerloom.network",
       {
         url: "https://rpc-v2.powerloom.network",
         tracking: "yes",
@@ -9029,11 +8472,6 @@ export const extraRpcs = {
         url: "wss://zircuit-mainnet.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://zircuit1-mainnet.liquify.com",
-        tracking: "yes",
-        trackingDetails: privacyStatement.liquify,
       },
       {
         url: "https://zircuit.rpc.sentio.xyz",
@@ -9100,11 +8538,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tenderly,
       },
       {
-        url: "https://node.histori.xyz/fraxtal-mainnet/8ry9f6t9dct1se2hlagxnd9n2a",
-        tracking: "none",
-        trackingDetails: privacyStatement.Histori,
-      },
-      {
         url: "https://fraxtal.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
@@ -9142,8 +8575,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://rpc.immutable.com",
-      "https://immutable-zkevm.drpc.org",
-      "wss://immutable-zkevm.drpc.org",
       {
         url: "https://immutable-zkevm.drpc.org",
         tracking: "none",
@@ -9203,11 +8634,6 @@ export const extraRpcs = {
         url: "https://lisk.gateway.tenderly.co",
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
-      },
-      {
-        url: "https://api-lisk-mainnet.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
-        tracking: "limited",
-        trackingDetails: privacyStatement.dwellir,
       },
       {
         url: "https://lisk-mainnet.gateway.tatum.io",
@@ -9321,7 +8747,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc.sx-rollup-testnet.t.raas.gelato.cloud",
     ],
   },
   388: {
@@ -9351,7 +8776,6 @@ export const extraRpcs = {
   },
   20230825: {
     rpcs: [
-      "https://testnet.vcity.app",
       {
         url: "https://testnet.vcity.app",
         tracking: "none",
@@ -9457,11 +8881,6 @@ export const extraRpcs = {
       "https://story.evm.t.stavr.tech",
       "https://story-testnet-jsonrpc.blockhub.id",
       "https://story-testnet-jsonrpc.daaps-j4ran.cloud",
-      {
-        url: "https://story-testnet-evm.itrocket.net",
-        tracking: "none",
-        trackingDetails: privacyStatement.itrocket,
-      },
       "https://story-rpc-evm.validatorvn.com",
       "https://rpc-storyevm-testnet.aldebaranode.xyz",
       "https://rpc-evm-story.rawaki.xyz",
@@ -9486,8 +8905,6 @@ export const extraRpcs = {
 
   16600: {
     rpcs: [
-      "https://evmrpc-testnet.0g.ai",
-      "https://0g-json-rpc-public.originstake.com",
       "https://og-testnet-jsonrpc.blockhub.id",
       {
         url: "https://0g-json-rpc-public.originstake.com",
@@ -9536,9 +8953,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
     ],
-  },
-  5577: {
-    rpcs: ["https://rpc.taaqo.com"],
   },
   1750: {
     rpcs: [
@@ -9591,7 +9005,6 @@ export const extraRpcs = {
     rpcs: [
       "https://rpc.moksha.vana.org",
       "https://rpc-moksha-vana.josephtran.xyz",
-      "https://moksha-vana-rpc.tech-coha05.xyz",
     ],
   },
 
@@ -9759,6 +9172,10 @@ export const extraRpcs = {
       "https://aia-dataseed4.aiachain.org",
       "https://aiachain.bycrpc.com",
       "https://aiachain.znodes.net",
+      "wss://dataseed1.aiachain.org",
+      "wss://dataseed2.aiachain.org",
+      "wss://dataseed3.aiachain.org",
+      "wss://dataseed4.aiachain.org",
     ],
   },
   2192: {
@@ -9831,11 +9248,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodies,
       },
       {
-        url: "https://sei.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://sei.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
@@ -9892,19 +9304,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://unichain.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
-      },
-      {
         url: "https://unichain-mainnet.gateway.tatum.io/",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
-      },
-      {
-        url: "https://rpc.poolz.finance/unichain",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
       },
       {
         url: "https://api-unichain-mainnet.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
@@ -9958,9 +9360,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://unichain-sepolia.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
+        url: "https://unichain-sepolia.rpc.thyme.sh/public",
+        tracking: "none",
+        trackingDetails: privacyStatement.thyme,
       },
     ],
   },
@@ -9993,6 +9395,16 @@ export const extraRpcs = {
         url: "wss://ink-sepolia.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://ink-sepolia-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "wss://ink-sepolia-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
       },
     ],
   },
@@ -10031,6 +9443,16 @@ export const extraRpcs = {
         url: "https://ink.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://ink-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "wss://ink-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
       },
     ],
   },
@@ -10215,7 +9637,6 @@ export const extraRpcs = {
       "https://rpc.vana.org",
       "https://evm-rpc-vana.josephtran.xyz",
       "https://evm-rpc-vana.j-node.net",
-      "https://islander-vana-rpc.spidernode.net",
     ],
   },
   543210: {
@@ -10267,19 +9688,9 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.ankr,
       },
       {
-        url: "wss://sonic.callstaticrpc.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.callstatic,
-      },
-      {
         url: "https://sonic.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
-      },
-      {
-        url: "https://sonic.therpc.io",
-        tracking: "limited",
-        trackingDetails: privacyStatement.therpc,
       },
       {
         url: "https://sonic-json-rpc.stakely.io/",
@@ -10311,6 +9722,11 @@ export const extraRpcs = {
         url: "https://sonic-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
+      },
+      {
+        url: "https://rpc.driftguard.live/sonic",
+        tracking: "none",
+        trackingDetails: privacyStatement.driftguard,
       },
     ],
   },
@@ -10352,7 +9768,6 @@ export const extraRpcs = {
       },
       "https://mainnet.datarpc.io",
       "https://mainnet.storyrpc.io",
-      "https://story-evm-rpc.spidernode.net",
       {
         url: "https://evm-rpc.story.mainnet.dteam.tech",
         tracking: "none",
@@ -10364,11 +9779,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.originstake,
       },
       {
-        url: "https://lightnode-json-rpc-mainnet-story.grandvalleys.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.GrandValley,
-      },
-      {
         url: "https://story-mainnet-evm.itrocket.net",
         tracking: "none",
         trackingDetails: privacyStatement.itrocket,
@@ -10376,17 +9786,14 @@ export const extraRpcs = {
       "https://evm-rpc-story.j-node.net",
       "https://story-evm-rpc.krews.xyz",
       "https://evmrpc.story.nodestake.org",
-      "https://story-mainnet.zenithnode.xyz",
       "https://evm-rpc.story.silentvalidator.com",
       "https://story-mainnet-evmrpc.mandragora.io",
       "https://rpc-storyevm.aldebaranode.xyz",
-      "https://evm.story.cumulo.me",
       {
         url: "https://rpc.ankr.com/story_mainnet",
         tracking: "none",
         trackingDetails: privacyStatement.bctech,
       },
-      "https://evm-rpc-archive.story.node75.org",
       {
         url: "https://story-json-rpc.stakely.io/",
         tracking: "none",
@@ -10439,11 +9846,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.ankr,
       },
       {
-        url: "https://rpc.ankr.com/monad_testnet",
-        tracking: "none",
-        trackingDetails: privacyStatement.ankr,
-      },
-      {
         url: "https://monad-testnet.gateway.tatum.io/",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
@@ -10454,11 +9856,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.onfinality,
       },
       "https://rpc-testnet.monadinfra.com",
-      {
-        url: "https://monad-testnet.api.onfinality.io/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.onfinality,
-      },
       {
         url: "https://monad-testnet-rpc.huginn.tech",
         tracking: "none",
@@ -10772,7 +10169,7 @@ export const extraRpcs = {
     ],
   },
   8691942025: {
-    rpcs: ["https://rpc.onfa.io", "https://rpc.onfachain.com", "wss://ws.onfachain.com", "wss://ws.onfa.io"],
+    rpcs: ["https://rpc.onfa.io", "wss://ws.onfachain.com", "wss://ws.onfa.io"],
   },
   232: {
     rpcs: [
@@ -10791,11 +10188,6 @@ export const extraRpcs = {
         url: "https://lens-mainnet.g.alchemy.com/public",
         tracking: "yes",
         trackingDetails: privacyStatement.alchemy,
-      },
-      {
-        url: "https://lens.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
       },
       {
         url: "https://lens.drpc.org",
@@ -10840,12 +10232,6 @@ export const extraRpcs = {
       "https://aeneid.storyrpc.io/",
       "https://evm-aeneid-story.j-node.net",
       "https://evmrpc-t.story.nodestake.org",
-      "https://json-rpc.story-aeneid.cumulo.me",
-      {
-        url: "https://lightnode-json-rpc-story.grandvalleys.com",
-        tracking: "none",
-        trackingDetails: privacyStatement.GrandValley,
-      },
       {
         url: "https://story-testnet-evm.itrocket.net",
         tracking: "none",
@@ -10858,14 +10244,11 @@ export const extraRpcs = {
       },
       "https://aeneid-evm-rpc.krews.xyz",
       "https://story-aeneid-rpc.spidernode.net",
-      "https://evm-rpc.story.testnet.node75.org",
-      "https://story-aeneid-json-rpc.auranode.xyz",
     ],
   },
   224433: {
     rpcs: [
       "https://cancun-rpc.conet.network",
-      "https://rpc.conet.network",
       {
         url: "https://conet.network/",
         tracking: "none",
@@ -10875,7 +10258,6 @@ export const extraRpcs = {
   },
   224400: {
     rpcs: [
-      "https://mainnet-rpc.conet.network",
       {
         url: "https://conet.network/",
         tracking: "none",
@@ -10951,16 +10333,6 @@ export const extraRpcs = {
       },
       {
         url: "https://rpc.hoodi.ethpandaops.io",
-      },
-      {
-        url: "https://0xrpc.io/hoodi",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
-      },
-      {
-        url: "wss://0xrpc.io/hoodi",
-        tracking: "none",
-        trackingDetails: privacyStatement["0xRPC"],
       },
       {
         url: "https://ethereum-hoodi.gateway.tatum.io/",
@@ -11271,11 +10643,6 @@ export const extraRpcs = {
       },
       "https://coti-rpc.Hyperflow.finance",
       "wss://coti-rpc.Hyperflow.finance",
-      {
-        url: "https://rpc.poolz.finance/coti",
-        tracking: "limited",
-        trackingDetails: privacyStatement.poolz,
-      },
       "https://tokyo.fullnode.mainnet.coti.io/rpc",
       "wss://tokyo.fullnode.mainnet.coti.io/ws",
       "https://virginia.fullnode.mainnet.coti.io/rpc",
@@ -11310,7 +10677,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://enugu-rpc.assetchain.org",
-      "https://eth.nodebridge.xyz/assetchaintestnet/exec/b903e07d-54ee-4c4d-bffb-8b073e8163fa",
     ],
   },
   42429: {
@@ -11374,7 +10740,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://mainnet-rpc.assetchain.org",
-      "https://eth.nodebridge.xyz/assetchain/exec/b2da3d33-5708-4f61-8d1e-2c677124c35a",
     ],
   },
   2691: {
@@ -11385,11 +10750,6 @@ export const extraRpcs = {
         trackingDetails: "No user tracking or data collection",
       },
 
-      {
-        url: "https://splendor-rpc.org/",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
     ],
     websiteDead: false,
     rpcWorking: true,
@@ -11438,11 +10798,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       {
-        url: "https://rpc.nodeflare.app/plasma/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.nodeflare,
-      },
-      {
         url: "https://plasma.drpc.org",
         tracking: "none",
         trackingDetails: "No user tracking or data collection",
@@ -11467,105 +10822,6 @@ export const extraRpcs = {
         url: "https://plasma-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12123: {
-    rpcs: [
-      {
-        url: "https://hoodi.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12124: {
-    rpcs: [
-      {
-        url: "https://eth-beacon-chain-hoodi.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12125: {
-    rpcs: [
-      {
-        url: "https://sonic-testnet-v2.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12126: {
-    rpcs: [
-      {
-        url: "https://hyperliquid.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12127: {
-    rpcs: [
-      {
-        url: "https://monad-testnet.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12128: {
-    rpcs: [
-      {
-        url: "https://hemi.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12129: {
-    rpcs: [
-      {
-        url: "https://hemi-testnet.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12130: {
-    rpcs: [
-      {
-        url: "https://gnosis-beacon-chain.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
-      },
-    ],
-    websiteDead: false,
-    rpcWorking: true,
-  },
-  12131: {
-    rpcs: [
-      {
-        url: "https://gnosis-chiado.drpc.org",
-        tracking: "none",
-        trackingDetails: "No user tracking or data collection",
       },
     ],
     websiteDead: false,
@@ -11653,6 +10909,40 @@ export const extraRpcs = {
       },
     ],
   },
+  5042: {
+    rpcs: [
+      {
+        url: "https://arc-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "wss://arc-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "https://rpc.beamrpc.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.beam,
+      },
+      {
+        url: "wss://rpc.beamrpc.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.beam,
+      },
+      {
+        url: "https://rpc-arc.blockmachine.io",
+        tracking: "none",
+        trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://arc.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+    ],
+  },
   5042002: {
     rpcs: [
       {
@@ -11664,6 +10954,16 @@ export const extraRpcs = {
         url: "wss://arc-testnet.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://arc-testnet-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "wss://arc-testnet-rpc.publicnode.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.publicnode,
       },
     ],
   },
@@ -11712,16 +11012,6 @@ export const extraRpcs = {
   1440000: {
     rpcs: [
       {
-        url: "https://xrplevm.buildintheshade.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.grove,
-      },
-      {
-        url: "wss://xrplevm.buildintheshade.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.grove,
-      },
-      {
         url: "https://xrpl.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
@@ -11735,16 +11025,6 @@ export const extraRpcs = {
   },
   1449000: {
     rpcs: [
-      {
-        url: "https://xrplevm-testnet.buildintheshade.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.grove,
-      },
-      {
-        url: "wss://xrplevm-testnet.buildintheshade.com",
-        tracking: "limited",
-        trackingDetails: privacyStatement.grove,
-      },
     ],
   },
   766: {
@@ -11942,16 +11222,6 @@ export const extraRpcs = {
   },
   420420417: {
     rpcs: [
-      {
-        url: "https://services.polkadothub-rpc.com/testnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.OpsLayer,
-      },
-      {
-        url: "wss://services.polkadothub-rpc.com/testnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.OpsLayer,
-      },
       "https://eth-rpc.testnet.polkadot.io",
       "wss://eth-rpc.testnet.polkadot.io",
     ],
@@ -11961,18 +11231,18 @@ export const extraRpcs = {
   },
   420420419: {
     rpcs: [
-      {
-        url: "https://services.polkadothub-rpc.com/mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.OpsLayer,
-      },
-      {
-        url: "wss://services.polkadothub-rpc.com/mainnet",
-        tracking: "limited",
-        trackingDetails: privacyStatement.OpsLayer,
-      },
       "https://eth-rpc.polkadot.io",
       "wss://eth-rpc.polkadot.io",
+      {
+        url: "https://doteth.saxemberg.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.Saxemberg,
+      },
+      {
+        url: "wss://dothub.saxemberg.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.Saxemberg,
+      },
     ],
   },
   688689: {
@@ -12079,6 +11349,15 @@ export const extraRpcs = {
     rpcs: [
       {
         url: "https://rpc.evm.mirasmanda.uz",
+        tracking: "none",
+        trackingDetails: privacyStatement.mirasmanda,
+      },
+    ],
+  },
+  1215655279: {
+    rpcs: [
+      {
+        url: "https://rpc-uat.evm.mirasmanda.uz",
         tracking: "none",
         trackingDetails: privacyStatement.mirasmanda,
       },
@@ -12275,6 +11554,7 @@ export const extraRpcs = {
   },
   94: {
     rpcs: [
+      "https://rpc-light.swissdlt.tech",
       {
         url: "https://lb.routeme.sh/rpc/evm/94",
         tracking: "limited",
@@ -15505,11 +14785,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: "No user tracking or data collection",
       },
-      {
-        url: "https://hyperevm-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   4663: {
@@ -15551,9 +14826,34 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       {
+        url: "https://rpc.degenprotocol.io/robinhood",
+        tracking: "none",
+        trackingDetails: privacyStatement.degenprotocol,
+      },
+      {
         url: "https://rpc-robinhood.blockmachine.io",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://rpc-robinhood.globalstake.io",
+        tracking: "none",
+        trackingDetails: privacyStatement.GlobalStake,
+      },
+      {
+        url: "wss://rpc-robinhood.globalstake.io/ws",
+        tracking: "none",
+        trackingDetails: privacyStatement.GlobalStake,
+      },
+      {
+        url: "https://robinhood-mainnet.gateway.tatum.io",
+        tracking: "yes",
+        trackingDetails: privacyStatement.tatum,
+      },
+      {
+        url: "https://robinhood.daybreak-rpc.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.daybreak,
       },
     ],
   },
@@ -15643,17 +14943,12 @@ export const extraRpcs = {
   73571: {
     rpcs: [
       {
-        url: "https://seleman.monarcaproject.com/rpc",
+        url: "https://explorer.primevertexlabs.com.mx/rpc",
         tracking: "none",
         trackingDetails: privacyStatement.seleman,
       },
       {
-        url: "https://seleman-edge.mineriafjs.workers.dev/rpc",
-        tracking: "none",
-        trackingDetails: privacyStatement.seleman,
-      },
-      {
-        url: "wss://seleman-ws.monarcaproject.com",
+        url: "wss://explorer-ws.primevertexlabs.com.mx",
         tracking: "none",
         trackingDetails: privacyStatement.seleman,
       },
@@ -15677,6 +14972,18 @@ export const extraRpcs = {
           "RANNTA X-Chain public RPC does not track users or correlate RPC requests with individual users. No advertising or third-party analytics are used on the public RPC endpoint. https://rannta.com/privacy",
       },
     ],
+  },
+  101089: {
+    rpcs: ["https://evm-rpc-testnet.xitchain.com"],
+  },
+  6736: {
+    rpcs: ["https://api.windcrypto.com/rpc"],
+  },
+  52401: {
+    rpcs: ["https://rpc.quinvium.com"],
+  },
+  52402: {
+    rpcs: ["https://rpc1.quinvium.com"],
   },
 };
 
